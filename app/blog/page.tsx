@@ -33,7 +33,7 @@ export default function BlogPage() {
           <span>{blogPosts.length} field notes · {categories.length} topics</span>
         </div>
 
-        <Link className="lg-feature" href={`/blog/${featured.slug}`}>
+        {featured && <Link className="lg-feature" href={`/blog/${featured.slug}`}>
           <div className="lg-feature-media"><img src={featured.thumbnail} alt={`${featured.title} illustration`} fetchPriority="high" /></div>
           <div className="lg-feature-copy">
             <span className="lg-post-meta">Featured note · {featured.category}</span>
@@ -42,7 +42,7 @@ export default function BlogPage() {
             <span className="lg-post-meta" style={{ color: 'var(--lg-sage)' }}><time dateTime={featured.publishedAt}>{featured.publishedAt}</time> · {featured.readTime}</span>
             <span className="lg-link" style={{ marginTop: 18 }}>Read the field note</span>
           </div>
-        </Link>
+        </Link>}
 
         <div className="lg-card-grid">
           {rest.map((post, index) => (
