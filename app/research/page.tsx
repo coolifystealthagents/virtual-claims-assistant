@@ -33,7 +33,7 @@ export default function ResearchPage() {
           <span>{researchPosts.length} briefs · {clusters.length} clusters</span>
         </div>
 
-        <Link className="lg-feature" href={`/research/${featured.slug}`}>
+        {featured && <Link className="lg-feature" href={`/research/${featured.slug}`}>
           <div className="lg-feature-media"><img src={featured.thumbnail} alt={`${featured.title} illustration`} fetchPriority="high" /></div>
           <div className="lg-feature-copy">
             <span className="lg-post-meta">Featured brief · {featured.cluster}</span>
@@ -42,7 +42,7 @@ export default function ResearchPage() {
             <span className="lg-post-meta" style={{ color: 'var(--lg-sage)' }}><time dateTime={featured.publishedAt}>{featured.publishedAt}</time> · {featured.readTime || 'Research brief'}</span>
             <span className="lg-link" style={{ marginTop: 18 }}>Read the brief</span>
           </div>
-        </Link>
+        </Link>}
 
         <div className="lg-card-grid">
           {rest.map((post, index) => (
