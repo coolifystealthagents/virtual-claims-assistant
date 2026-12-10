@@ -1,0 +1,16 @@
+Document Data Entry Services for Insurance Claims Files
+Virtual Claims Assistant
+
+Claims Document Coordination: intake, indexing and file organization
+FNOL Intake Support: capturing loss details into claim system fields
+Claims Quality Support: data accuracy checks and exception flagging
+
+Illustrative evidence to request
+A sample claim file index showing documents sorted, labeled and keyed into standard data fields, with exception notes
+
+Review owner
+Assigned adjuster
+Authorized claims professionals decide coverage, liability, reserves and settlement.
+
+Contact
+https://virtualclaimsassistant.com/contact-us

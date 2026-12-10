@@ -1,0 +1,16 @@
+Medical Record Retrieval for Insurance Claims
+Virtual Claims Assistant
+
+Claims-processing use cases
+Secure record transmission and handling
+Request-to-delivery process
+
+Illustrative evidence to request
+Sample secure delivery confirmation and claims-file record packet (redacted)
+
+Review owner
+Assigned adjuster
+Authorized claims professionals decide coverage, liability, reserves and settlement.
+
+Contact
+https://virtualclaimsassistant.com/contact-us

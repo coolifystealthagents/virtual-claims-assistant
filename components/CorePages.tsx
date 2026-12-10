@@ -1,3 +1,4 @@
+import PhotoCatalog from "../app/services/_guide/Catalog";
 import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import { ArrowIcon } from './Icons';
@@ -111,25 +112,7 @@ export function ServicesCorePage() {
         actions={<Link className="lg-btn lg-btn--clay" href="/contact-us">Plan a support role <ArrowIcon /></Link>}
       />
 
-      <section className="lg-section lg-section--index">
-        <div className="lg-container">
-          <SectionHead
-            label="Role index"
-            title={<>Match support to the actual queue.</>}
-            copy="Start with one workflow. Combine roles only after ownership, evidence, access, and review are stable."
-          />
-          <div className="lg-services">
-            {site.services.map((service, index) => (
-              <Link className="lg-service-row" href={serviceHref(service.slug)} key={service.slug} data-reveal style={{ '--lg-delay': `${(index % 3) * 50}ms` } as CSSProperties}>
-                <span>{roleTabs[service.slug] || 'Claims'}</span>
-                <h3>{service.name}</h3>
-                <p>{service.short}</p>
-                <b aria-hidden="true">↗</b>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PhotoCatalog/>
 
       <section className="lg-section lg-section--sand">
         <div className="lg-container">
