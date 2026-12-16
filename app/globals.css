@@ -21,3 +21,7 @@
 @media(max-width:600px){.design-evidence .hero-visual{clip-path:none;border:0;overflow:visible}.hero-visual{aspect-ratio:auto}.hero-picture{position:relative;inset:auto;aspect-ratio:3/2;overflow:hidden;border-radius:24px}.design-evidence .hero-picture{clip-path:polygon(4% 0,100% 0,96% 100%,0 94%);border:2px solid var(--primary)}.hero-label{position:relative;left:auto;bottom:auto;width:100%;margin-top:.75rem}}
 .mobile-toc{display:none}
 @media(max-width:900px){.mobile-toc{display:block;border:1px solid var(--line,#ddd);background:#fff;padding:14px 16px;margin:0 0 22px}.mobile-toc summary{cursor:pointer;font-weight:700;font-size:14px}.mobile-toc nav{display:grid;gap:6px;margin-top:10px}.mobile-toc nav a{font-size:14px;text-decoration:underline}}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root body main > section.hero > div.hero-grid > div.hero-copy > p.intro{color:#666666!important}
