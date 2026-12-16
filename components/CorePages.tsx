@@ -105,7 +105,7 @@ export function ServicesCorePage() {
         title={<>Focused roles for <em style={{ color: 'var(--lg-clay)', fontStyle: 'italic' }}>evidence heavy work.</em></>}
         lead="Choose the workflow where administrative preparation, coordination, and follow through can give accountable claims professionals more room to review and decide."
         fileLabel="Service index"
-        fileTitle="Eight focused claims roles."
+        fileTitle="32 claims support services."
         fileNote="Each role has distinct inputs, outputs, controls, and decision boundaries."
         image="/claims/photos/services-hero.jpg"
         imageAlt="Two claims specialists reviewing printed files and a laptop together in a modern office"
