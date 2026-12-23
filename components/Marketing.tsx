@@ -1,3 +1,4 @@
+import { ServiceCapabilityIcon } from "./ServiceCapabilityIcon";
 import Link from 'next/link';
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
@@ -125,7 +126,7 @@ export function HomePage() {
             {site.services.map((service, index) => (
               <Link className="lg-role" href={`/services/${service.slug}`} key={service.slug} data-reveal style={{ '--lg-delay': `${(index % 2) * 60}ms` } as CSSProperties}>
                 <span className="lg-role-tab">{roleTabs[service.slug] || 'Claims'}</span>
-                <h3>{service.name}</h3>
+                <h3 style={{display:"flex",alignItems:"flex-start",gap:10}}><ServiceCapabilityIcon item={service.slug}/>{service.name}</h3>
                 <p>{service.short}</p>
                 <span className="lg-role-foot"><span>{service.tasks[0]}</span><span>Review role</span></span>
                 <span className="lg-role-arrow" aria-hidden="true">↗</span>
