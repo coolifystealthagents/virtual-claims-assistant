@@ -15,7 +15,7 @@ const clusters = [...new Set(researchPosts.map((post) => post.cluster))];
 
 export default function ResearchPage() {
   const [featured, ...rest] = researchPosts;
-  return <main id="main-content" tabIndex={-1} className="lg-index">
+  return <main id="main-content" tabIndex={-1} className="lg-index"><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/do-claim-status-tools-answer-customer-questions-study\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(19, 37, 29);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/study-heroes/do-claim-status-tools-answer-customer-questions-study.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Do claim status tools answer customer questions?</strong><span>Read the study &rarr;</span></span></a></div>"}}/>
     <PageHero
       label="Claims research file"
       title={<>Evidence before <em style={{ color: 'var(--lg-clay)', fontStyle: 'italic' }}>inference.</em></>}
