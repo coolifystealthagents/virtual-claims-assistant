@@ -1,0 +1,214 @@
+[
+  {
+    "name": "First notice & intake",
+    "items": [
+      {
+        "path": "/services/fnol-intake-support",
+        "title": "FNOL intake support",
+        "description": "Capture first notice details and route incomplete intake records.",
+        "image": "/service-overview/e235de3b1944.webp"
+      }
+    ]
+  },
+  {
+    "name": "Evidence & documentation",
+    "items": [
+      {
+        "path": "/services/claims-document-coordination",
+        "title": "Claims document coordination",
+        "description": "Organize claim documents and track outstanding information.",
+        "image": "/service-overview/16b5a8ecc2a0.webp"
+      },
+      {
+        "path": "/services/claims-correspondence-support",
+        "title": "Claims correspondence support",
+        "description": "Prepare approved claim correspondence and maintain contact logs.",
+        "image": "/service-overview/9a52a488aeeb.webp"
+      },
+      {
+        "path": "/services/outsourced-claims-file-document-indexing-services",
+        "title": "Claims File Document Indexing and Coordination Services",
+        "description": "Index claim file records and flag missing or inconsistent documents.",
+        "image": "/service-overview/99b27fed508a.webp"
+      },
+      {
+        "path": "/services/claims-photo-and-evidence-organization-virtual-assistant",
+        "title": "Claims Evidence & Photo Organization Support",
+        "description": "Organize supplied claim photographs and evidence indexes.",
+        "image": "/service-overview/f87d6023f3e9.webp"
+      },
+      {
+        "path": "/services/insurance-claims-medical-records-retrieval",
+        "title": "Medical Record Retrieval for Insurance Claims",
+        "description": "Track authorized medical record requests and received documents.",
+        "image": "/service-overview/1ce177039cc9.webp"
+      },
+      {
+        "path": "/services/outsourced-claims-mail-and-correspondence-processing-services",
+        "title": "Claims Intake and Correspondence Processing Support Services",
+        "description": "Record incoming claim correspondence and route assigned requests.",
+        "image": "/service-overview/24878e4406d8.webp"
+      },
+      {
+        "path": "/services/claims-process-documentation-virtual-assistant",
+        "title": "Claims Process Documentation & SOP Support",
+        "description": "Document approved procedures and maintain version-controlled instructions.",
+        "image": "/service-overview/bd022e110499.webp"
+      },
+      {
+        "path": "/services/claims-follow-up-and-document-collection",
+        "title": "Claims Follow-Up & Document Collection Support",
+        "description": "Track outstanding document requests and approved follow-ups.",
+        "image": "/service-overview/3a2bb6f0577a.webp"
+      },
+      {
+        "path": "/services/document-data-entry-services",
+        "title": "Document Data Entry Services for Insurance Claims Files",
+        "description": "Enter supplied claim records and flag missing information.",
+        "image": "/service-overview/caabaded3efd.webp"
+      }
+    ]
+  },
+  {
+    "name": "Recovery & review",
+    "items": [
+      {
+        "path": "/services/subrogation-admin-support",
+        "title": "Subrogation administration support",
+        "description": "Maintain approved subrogation records and follow-up tasks.",
+        "image": "/service-overview/8da27a8dc694.webp"
+      },
+      {
+        "path": "/services/claims-quality-support",
+        "title": "Claims quality support",
+        "description": "Prepare review samples and flag incomplete claim records.",
+        "image": "/service-overview/e46735b2700e.webp"
+      },
+      {
+        "path": "/services/subrogation-recovery-tracking-administrative-services-outsourced",
+        "title": "Outsourced Claims Administrative Support",
+        "description": "Track recovery records for review by authorized professionals.",
+        "image": "/service-overview/94af1f1552d0.webp"
+      },
+      {
+        "path": "/services/insurance-claims-audit-exception-reporting",
+        "title": "Claims Audit Exception Reporting Support",
+        "description": "Compile audit exception records and supporting documentation.",
+        "image": "/service-overview/b853c3289aea.webp"
+      }
+    ]
+  },
+  {
+    "name": "Policyholder & team coordination",
+    "items": [
+      {
+        "path": "/services/policyholder-status-support",
+        "title": "Policyholder status support",
+        "description": "Record approved policyholder updates and escalate open questions.",
+        "image": "/service-overview/d1d7bb8e8e16.webp"
+      },
+      {
+        "path": "/services/claims-triage-and-prioritization",
+        "title": "Claims Review, Classification and Prioritization",
+        "description": "Organize claim intake against approved triage rules for review.",
+        "image": "/service-overview/d9de6eea6bf4.webp"
+      },
+      {
+        "path": "/services/vendor-and-expert-coordination",
+        "title": "Vendor and expert coordination",
+        "description": "Coordinate vendor and expert appointments and documentation.",
+        "image": "/service-overview/6243c43f1ad7.webp"
+      },
+      {
+        "path": "/services/outsourced-claims-diary-management-services",
+        "title": "Dedicated Claims Support Team for Document Checks and File Maintenance",
+        "description": "Maintain claim diary records and document completeness checks.",
+        "image": "/service-overview/2c83b0fa8ade.webp"
+      },
+      {
+        "path": "/services/claims-policy-verification-administrative-support-outsourced",
+        "title": "Policy Verification Administrative Support",
+        "description": "Gather policy records for authorized verification and review.",
+        "image": "/service-overview/a04d0ae817f3.webp"
+      },
+      {
+        "path": "/services/claims-backlog-reduction-support-team-outsourced",
+        "title": "Outsourced Claims Backlog Reduction Support for Insurance Teams",
+        "description": "Organize outstanding claims tasks and flag aging work.",
+        "image": "/service-overview/a55a8b126811.webp"
+      },
+      {
+        "path": "/services/insurance-claims-expert-witness-coordination",
+        "title": "Expert Witness Coordination Support for Complex Insurance Claims",
+        "description": "Coordinate expert witness schedules and records for authorized reviewers.",
+        "image": "/service-overview/2b1de76f7c5d.webp"
+      },
+      {
+        "path": "/services/adjuster-administrative-assistant-outsourcing-for-claims",
+        "title": "Adjuster Administrative Support",
+        "description": "Maintain adjuster administrative queues and prepare supporting records.",
+        "image": "/service-overview/8eb994eefc7a.webp"
+      },
+      {
+        "path": "/services/claims-settlement-coordination",
+        "title": "Claims Settlement Coordination Support",
+        "description": "Track approved settlement handoffs and supporting documents.",
+        "image": "/service-overview/c3ac153d10ea.webp"
+      },
+      {
+        "path": "/services/claims-escalation-management",
+        "title": "Claims Escalation Management Support Services",
+        "description": "Record escalation details and route them to designated owners.",
+        "image": "/service-overview/6eda0b2a14bb.webp"
+      },
+      {
+        "path": "/services/policyholder-inquiry-support",
+        "title": "Policyholder Query Response Support",
+        "description": "Receive policyholder questions using approved response instructions.",
+        "image": "/service-overview/c20e636323e6.webp"
+      },
+      {
+        "path": "/services/service-provider-network-coordination",
+        "title": "Network and Service Provider Coordination for Claims",
+        "description": "Coordinate service provider records and appointment handoffs.",
+        "image": "/service-overview/b56c91057e08.webp"
+      },
+      {
+        "path": "/services/claims-fast-tracking-support",
+        "title": "Claims Fast-Tracking and Triage Support",
+        "description": "Prepare triage records using approved criteria and flag exceptions.",
+        "image": "/service-overview/f8f7b28c8ec8.webp"
+      },
+      {
+        "path": "/services/claims-data-entry-support",
+        "title": "Adjuster Work Queue and Diary Support",
+        "description": "Maintain adjuster queue and diary entries under approved procedures.",
+        "image": "/service-overview/149fa3dbc30c.webp"
+      },
+      {
+        "path": "/services/insurance-administrative-support",
+        "title": "Insurance Policy Administration & Document Organization",
+        "description": "Organize policy records and approved insurance administration.",
+        "image": "/service-overview/192d66b4bbb1.webp"
+      },
+      {
+        "path": "/services/policyholder-claim-status-update-virtual-assistant",
+        "title": "Policyholder Claim Status Support with Virtual Assistants",
+        "description": "Share approved status updates and record remaining questions.",
+        "image": "/service-overview/16311b4b6733.webp"
+      },
+      {
+        "path": "/services/claims-deadline-and-task-management",
+        "title": "Claims Task, Schedule and Deadline Management",
+        "description": "Track deadlines, schedules and assigned claim follow-ups.",
+        "image": "/service-overview/f327ec0bfc88.webp"
+      },
+      {
+        "path": "/services/adjuster-work-queue-support",
+        "title": "Adjuster work queue support",
+        "description": "Maintain adjuster task records and escalate unresolved items.",
+        "image": "/service-overview/4fbb3650b947.webp"
+      }
+    ]
+  }
+]

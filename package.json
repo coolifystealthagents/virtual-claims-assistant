@@ -11,7 +11,7 @@
     "audit": "npm test && npm run typecheck && npm run build && python3 scripts/ban_dashes.py .next/server/app"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

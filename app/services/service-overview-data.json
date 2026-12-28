@@ -1,0 +1,75 @@
+{
+  "heading": "Clarity for every claims handoff.",
+  "intro": "Coordinate first notice, evidence records, correspondence and adjuster work queues while keeping claim authority with authorized professionals.",
+  "directory": "Claims support services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "Make every claim record review-ready",
+  "scopeIntro": "Agree on the required inputs, expected output, permissions and decision owner before assigning the work.",
+  "scope": [
+    [
+      "Intake, evidence indexing and correspondence",
+      "Define routine tasks, required inputs and approved operating instructions."
+    ],
+    [
+      "Diary tracking, recovery records and team coordination",
+      "Maintain records, track handoffs and bring exceptions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Coverage, liability, reserves, valuation, settlement, denial, fraud conclusions, payment, and legal, medical or regulatory interpretation remain with authorized professionals."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a first notice or claims document queue. Agree on volume, priorities and expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, skills and hours of coverage required for the assignment."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved claims systems, access controls and escalation rules. Agree on an initial representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review document indexes, outstanding requests and exception records before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the assignment, access and review responsibilities before starting.",
+  "faq": [
+    [
+      "Can we start with a first notice or claims document queue?",
+      "Yes. Agree on the expected output, recurring tasks and named reviewer before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved claims systems, access controls and escalation rules during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Coverage, liability, reserves, valuation, settlement, denial, fraud conclusions, payment, and legal, medical or regulatory interpretation remain with authorized professionals."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, expected workload and review criteria. Discuss how to review document indexes, outstanding requests and exception records."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage requirements and review process. We can help define a useful starting assignment."
+  ],
+  "heroId": "",
+  "ctaId": "cta-global-final-bookcall",
+  "directoryId": "",
+  "scopeCtaId": "",
+  "heroLabel": "Contact us",
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Two claims specialists reviewing printed files and a laptop together in a modern office",
+    "width": 1320,
+    "height": 885
+  }
+}
