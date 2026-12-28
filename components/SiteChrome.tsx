@@ -41,7 +41,7 @@ export function Header() {
       <a className="lg-skip" href="#main-content">Skip to main content</a>
       <header data-site-header="sticky" className="lg-header">
         <div className="lg-nav-inner">
-          <Link className="lg-brand" href="/" aria-label={`${site.name} home`}>
+          <Link className="lg-brand" href="/">
             <Image src="/logo.svg" alt="" width={38} height={38} priority />
             <span className="lg-brand-copy">
               <span className="lg-brand-name">{site.name}</span>
@@ -81,7 +81,7 @@ export function Footer() {
     <footer data-site-footer="true" className="lg-footer">
       <div className="lg-footer-grid lg-container">
         <div className="lg-footer-brand">
-          <Link className="lg-brand" href="/" aria-label={`${site.name} home`}>
+          <Link className="lg-brand" href="/">
             <Image src="/logo.svg" alt="" width={40} height={40} />
             <span className="lg-brand-copy">
               <span className="lg-brand-name">{site.name}</span>
