@@ -3507,7 +3507,22 @@ img {
 }
 
 .editorial-detail .article-hero-media {
-  display: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  min-width: 0 !important;
+  justify-self: end !important;
+}
+
+.editorial-detail .article-hero-media img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  height: auto !important;
+  aspect-ratio: 1200 / 630 !important;
+  object-fit: cover !important;
+  border: 1px solid var(--lg-forest) !important;
+  box-shadow: 8px 8px 0 rgba(19, 37, 29, 0.18) !important;
 }
 
 .editorial-detail .editorial-shell {
@@ -3556,6 +3571,8 @@ img {
 }
 
 .editorial-detail .editorial-sidebar {
+  height: calc(100vh - 108px) !important;
+  max-height: calc(100vh - 108px) !important;
   border: 1px solid var(--lg-forest) !important;
   background: var(--lg-cream) !important;
 }
@@ -3617,6 +3634,47 @@ img {
   color: var(--lg-cream) !important;
   font-weight: 600 !important;
   text-decoration: none !important;
+}
+
+.editorial-detail .article-banner {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin: 32px 0 !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--lg-forest) !important;
+  background: var(--lg-cream) !important;
+}
+
+.editorial-detail .article-banner p {
+  flex: 1 1 240px;
+  max-width: 520px !important;
+  margin: 0 !important;
+  color: var(--lg-muted) !important;
+  font-family: var(--lg-body) !important;
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+}
+
+.editorial-detail .article-banner .article-cta-button,
+.editorial-detail .article-final .article-cta-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 17px !important;
+  border: 1px solid var(--lg-forest) !important;
+  border-radius: 0 !important;
+  background: var(--lg-clay) !important;
+  color: var(--lg-cream) !important;
+  font-family: var(--lg-body) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
 }
 
 /* About core page --------------------------------------------------------- */
