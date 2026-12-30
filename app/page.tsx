@@ -1,3 +1,4 @@
+import "./typography.css";
 import type { Metadata } from 'next';
 import { HomePage } from '@/components/Marketing';
 import { site } from '@/lib/site';

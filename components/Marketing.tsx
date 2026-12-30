@@ -45,7 +45,7 @@ const decideItems = [
 
 export function HomePage() {
   return (
-    <main id="main-content" tabIndex={-1} className="home lg-home">
+    <main id="main-content" tabIndex={-1} className="home lg-home" data-typography-page="home">
       <section className="lg-hero">
         <div className="lg-hero-grid lg-container">
           <div className="lg-hero-copy">

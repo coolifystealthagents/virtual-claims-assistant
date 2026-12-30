@@ -1,3 +1,4 @@
+import "../typography.css";
 import type { Metadata } from 'next';
 import ServiceOverview from "./ServiceOverview";
 
@@ -9,4 +10,4 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: '/services', images: [{ url: '/claims/services-map.svg', alt: 'Claims support workflow map' }] },
   twitter: { card: 'summary_large_image', title, description, images: ['/claims/services-map.svg'] }
 };
-export default function ServicesPage() { return <main id="main-content" tabIndex={-1} className="lg-page lg-services"><ServiceOverview/></main>; }
+export default function ServicesPage() { return <main data-typography-page="services" id="main-content" tabIndex={-1} className="lg-page lg-services"><ServiceOverview/></main>; }
