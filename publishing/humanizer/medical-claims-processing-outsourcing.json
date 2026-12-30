@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/medical-claims-processing-outsourcing.before-paragraph-fix.md",
+  "before_sha256": "782a8e0fa761d8cef5d454950a3511ec851f8a682e37bf57aee73949b5703f0d",
+  "audit_path": "publishing/humanizer/medical-claims-processing-outsourcing.audit.md",
+  "final_sha256": "9e91119354111718c8f9622ae31ffd5fdae46958be6a336a7038ed5716c4c020",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Medical Claims Processing Outsourcing",
+    "Overview of medical claims processing outsourcing",
+    "Benefits specific to medical claims",
+    "Technological tools used to accelerate processing",
+    "Choosing the right outsourcing partner",
+    "Impact on healthcare providers and insurers",
+    "Common questions",
+    "Why outsource medical claims processing?",
+    "What technologies support outsourced medical claims?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
