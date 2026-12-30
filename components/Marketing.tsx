@@ -188,8 +188,8 @@ export function HomePage() {
       <section className="lg-quality">
         <div className="lg-quality-grid lg-container">
           <figure className="lg-quality-photo">
-            <img src="/claims/photos/claims-quality.jpg" alt="A claims quality reviewer marking a printed claim file beside a laptop" width="1600" height="1067" loading="lazy" />
-            <figcaption><span>Weekly review</span><b>Evidence checked against the source record</b></figcaption>
+            <img src="/section-images/M-I21-001.webp" alt="Claims specialist on the phone" width="1600" height="1067" loading="lazy" />
+            <figcaption><span>Claims support</span><b>Following up by phone</b></figcaption>
           </figure>
           <div className="lg-quality-copy">
             <p className="lg-eyebrow">Quality you can inspect</p>
@@ -218,8 +218,8 @@ export function HomePage() {
       <section className="lg-section lg-section--cream">
         <div className="lg-team lg-container">
           <figure className="lg-team-photo" data-lg-tilt data-tilt-strength="2">
-            <Image src="/brand/stealth-agents-team-bacolod.jpg" alt="The official StealthAgents team in Bacolod" width={953} height={540} sizes="(max-width: 900px) 100vw, 48vw" loading="lazy" />
-            <figcaption><span>Official team · Bacolod City, Philippines</span><b>StealthAgents</b></figcaption>
+            <Image src="/section-images/M-PEOPLE-011.webp" alt="Assistant meeting with colleagues" width={953} height={540} sizes="(max-width: 900px) 100vw, 48vw" loading="lazy" />
+            <figcaption><span>Team collaboration · Illustrative image</span><b>StealthAgents</b></figcaption>
           </figure>
           <div className="lg-team-copy" data-reveal>
             <p className="lg-eyebrow">The team behind the file</p>
