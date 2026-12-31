@@ -1,12 +1,12 @@
 import type { BlogPost } from './types';
 
-export const december29BlogPosts: BlogPost[] = [
+export const december30BlogPosts: BlogPost[] = [
   {
     slug: 'medical-claims-processing-outsourcing',
     title: "Medical Claims Processing Outsourcing",
     description: "Explore medical claims processing outsourcing with practical steps, examples, and checks for deciding how to apply it to your workflow.",
     category: 'Claims operations',
-    publishedAt: '2026-12-29',
+    publishedAt: '2026-12-30',
     readTime: '6 min read',
     thumbnail: '/thumbnails/december-29/virtualclaimsassistant-medical-claims-processing-outsourcing.webp',
     sections: [
