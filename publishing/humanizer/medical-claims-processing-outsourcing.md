@@ -11,11 +11,11 @@ search_intent: "commercial"
 content_type: "seo"
 template_version: "v2"
 tier: 1
-publishedAt: "2026-12-29"
-updatedAt: "2026-12-29"
-datePublished: "2026-12-29"
-date: "2026-12-29"
-published: "2026-12-29"
+publishedAt: "2026-12-30"
+updatedAt: "2026-12-30"
+datePublished: "2026-12-30"
+date: "2026-12-30"
+published: "2026-12-30"
 category: "claims-processing"
 draft: false
 ---

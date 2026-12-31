@@ -39,3 +39,7 @@ Rendered QA on c06620b5ad0d2e700672eb7914ad41b8980cccf0 failed two checks: `shor
 - Split all 36 dense paragraphs at sentence boundaries into 2-3 sentence paragraphs in both the reviewed markdown and `lib/december29-blog.ts`: for example "Health bills pass through many hands. A patient sees a doctor." now stands as its own paragraph, and the eight-sentence staff-time paragraph splits into three short paragraphs. Order, wording, citations and the illustrative-example label are unchanged.
 - Added full viewport height to the shared editorial sidebar rule in `app/ledger.css` (`.editorial-detail .editorial-sidebar` height and max-height `calc(100vh - 108px)`), so the desktop rail spans from its sticky top to the viewport bottom and scrolls internally when contents exceed the screen.
 - Re-ran the Humanizer audit on the final markdown: average sentence words 7.93 (limit <=12), estimated grade 3.38 (limit <=3.9), 0 sentences over 25 words, 0 dense paragraphs over 3 sentences in rendered-prose segments. All previously reviewed sections keep the same exact headings and factual content. Final SHA256 9e91119354111718c8f9622ae31ffd5fdae46958be6a336a7038ed5716c4c020.
+
+## 2026-12-30 publication-date refresh
+
+Prose, headings, FAQ answers, links and sources are unchanged. Only the frontmatter publication date fields moved from 2026-12-29 to 2026-12-30 for the 2026-12-30 rollover. Final markdown SHA256 updated from 9e91119354111718c8f9622ae31ffd5fdae46958be6a336a7038ed5716c4c020 to b4a52cdbd5463ff0de9249c14e159779a6bfddb056778023f6d4ac57e6e0a4c8.
